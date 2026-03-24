@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tarefas</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+    <div class="topo">
+      <h1>📋 Tarefas</h1>
+      <button class="tema" onclick="toggleTema()">🌙</button>
+    </div>
+
+    <div class="input-group">
+      <input type="text" id="tarefa" placeholder="Digite uma tarefa...">
+      <button onclick="adicionarTarefa()">Adicionar</button>
+    </div>
+
+    <div class="filtros">
+      <button id="btn-todas" class="ativo" onclick="mudarFiltro('todas')">Todas</button>
+      <button id="btn-pendentes" onclick="mudarFiltro('pendentes')">Pendentes</button>
+      <button id="btn-concluidas" onclick="mudarFiltro('concluidas')">Concluídas</button>
+    </div>
+
+    <p id="contador"></p>
+
+    <div class="listas">
+      <div class="card">
+        <h2>📌 Pendentes</h2>
+        <ul id="pendentes"></ul>
+      </div>
+
+      <div class="card">
+        <h2>✅ Concluídas</h2>
+        <ul id="concluidas"></ul>
+      </div>
+    </div>
+
+    <button class="limpar" onclick="limparConcluidas()">Limpar concluídas</button>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

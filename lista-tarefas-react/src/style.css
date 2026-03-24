@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: white;
+  margin: 0;
+}
+
+/* APP */
+.app {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 25px;
+  background: #1e293b;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+}
+
+/* HEADER */
+.header h1 {
+  margin: 0;
+}
+
+.contador {
+  margin-top: 8px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* INPUT */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #0f172a;
+  color: white;
+  outline: none;
+}
+
+input:focus {
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+/* BOTÕES */
+button {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #3b82f6;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+/* FILTROS */
+.filtros {
+  display: flex;
+  gap: 5px;
+  margin-top: 15px;
+}
+
+.filtros button {
+  flex: 1;
+  background: #334155;
+}
+
+.filtros .ativo {
+  background: #3b82f6;
+}
+
+/* LISTA */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+/* ITEM */
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  background: #334155;
+  padding: 10px;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+  cursor: grab;
+}
+
+/* HOVER */
+li:hover {
+  transform: scale(1.02);
+  background: #475569;
+}
+
+/* DRAG */
+li:active {
+  cursor: grabbing;
+}
+
+li.dragging {
+  opacity: 0.5;
+}
+
+/* ANIMAÇÃO ENTRADA */
+li.novo {
+  opacity: 0;
+  transform: translateY(-10px);
+  animation: aparecer 0.25s ease forwards;
+}
+
+@keyframes aparecer {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ANIMAÇÃO REMOÇÃO */
+li.removendo {
+  opacity: 0;
+  transform: translateX(40px);
+}
+
+/* TEXTO */
+li span {
+  flex: 1;
+  font-size: 14px;
+}
+
+/* CONCLUÍDA */
+.concluida {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+/* BOTÃO DELETE */
+li button {
+  background: #ef4444;
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+li button:hover {
+  background: #dc2626;
+}
+
+/* VAZIO */
+.vazio {
+  text-align: center;
+  margin-top: 15px;
+  opacity: 0.6;
+}
+
+/* LIMPAR */
+.limpar {
+  margin-top: 20px;
+  width: 100%;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+/* RESPONSIVO */
+@media (max-width: 500px) {
+  .app {
+    margin: 20px;
+  }
+}
